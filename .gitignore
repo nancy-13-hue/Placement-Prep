@@ -1,0 +1,15 @@
+# Compiled executables
+*.out
+output
+output*
+main
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.o
+*.exe
