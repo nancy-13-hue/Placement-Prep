@@ -3,6 +3,7 @@
 This repository contains my placement preparation journey.
 
 ## Subjects
+- Java
 - DSA (C++)
 - Python
 - SQL
